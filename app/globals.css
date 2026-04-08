@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fcf7f8;
+  --foreground: #2d1f24;
+  --pink-soft: #f8dfe7;
+  --pink-light: #fdf1f5;
+  --gold: #caa76b;
+  --gold-dark: #b8914f;
+  --cream: #fffdfb;
+  --card: #ffffff;
+  --muted: #8f7f85;
+  --border: #f0dde4;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(180deg, #fff9fb 0%, #fcf4f6 45%, #f9f1f2 100%);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  direction: rtl;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+a {
+  transition: all 0.2s ease;
+}
+
+.container-mobile {
+  width: 100%;
+  max-width: 430px;
+  margin-inline: auto;
+}
+
+.card-soft {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(201, 167, 107, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #d9b87c 0%, #caa76b 50%, #b8914f 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 10px 24px rgba(202, 167, 107, 0.25);
+}
+
+.gold-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(202, 167, 107, 0.32);
+}
+
+.soft-btn {
+  background: rgba(255, 255, 255, 0.75);
+  color: var(--foreground);
+  border: 1px solid var(--border);
+}
+
+.section-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.section-subtitle {
+  color: var(--muted);
+  font-size: 0.94rem;
+  line-height: 1.8;
+}
